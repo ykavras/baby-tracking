@@ -3,47 +3,62 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Bebeğim – Baby Tracker</title>
-  <meta name="description" content="Bebeğim – Baby Tracker: emzirme, uyku, bez, büyüme ve ek gıda takibi, uyku planı, uyutucu sesler ve ay ay Gelişim Kitabı. Feeding, sleep, solids and growth tracker for babies." />
+  <title>Bebeğim: Bebek Takip Uygulaması – Emzirme, Uyku, Ek Gıda</title>
+  <meta name="description" content="Emzirme, uyku ve bez takibi, uyku planı, 12 uyutucu ses, 240'tan fazla besinli ek gıda rehberi, hamilelik takibi ve ay ay bebek gelişimi. iPhone ve Android'de." />
   <meta name="google-site-verification" content="v8Ae3suDCQQCe2xIh6zTP4mgd-VfDakRi_EtBLr0DJQ" />
   <meta name="theme-color" content="#16181D" />
-  <meta property="og:title" content="Bebeğim – Baby Tracker" />
-  <meta property="og:description" content="Bebeğin için her şey, tek uygulamada. Everything for your baby, in one app." />
-  <meta property="og:image" content="https://ykavras.github.io/baby-tracking/assets/icon.png" />
+  <link rel="canonical" href="https://ykavras.github.io/baby-tracking/" />
+  <link rel="alternate" hreflang="tr" href="https://ykavras.github.io/baby-tracking/" />
+  <link rel="alternate" hreflang="en" href="https://ykavras.github.io/baby-tracking/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://ykavras.github.io/baby-tracking/en/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Bebeğim – Baby Tracker" />
+  <meta property="og:url" content="https://ykavras.github.io/baby-tracking/" />
+  <meta property="og:title" content="Bebeğim – Bebek Takip Uygulaması" />
+  <meta property="og:description" content="Bebeğinin bir sonraki ihtiyacını bil: emzirme, uyku, ek gıda, hamilelik ve gelişim tek uygulamada." />
+  <meta property="og:image" content="https://ykavras.github.io/baby-tracking/assets/og-tr.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="apple-itunes-app" content="app-id=6781867516" />
   <link rel="icon" href="assets/icon.png" />
   <link rel="apple-touch-icon" href="assets/icon.png" />
   <script>
-    // Tema ve dil, ilk boyamadan önce: titreme olmasın.
+    // Tema ilk boyamadan önce: titreme olmasın. Dil, sayfanın adresiyle belirlenir (SEO: her dil ayrı adreste).
     (function () {
-      var d = document.documentElement, t, l, q = new URLSearchParams(location.search).get('lang');
-      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      var d = document.documentElement, t;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
       d.dataset.theme = t === 'light' || t === 'dark' ? t : 'system';
-      d.lang = q === 'tr' || q === 'en' ? q : l === 'tr' || l === 'en' ? l : (navigator.language || '').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
     })();
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/home.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ykavras.github.io/baby-tracking/#org", "name": "Albert Medya Yazılım ve Dijital Yayıncılık Hizmetleri A.Ş.", "email": "support@albertsoftware.com", "sameAs": ["https://www.instagram.com/babytracker.co/", "https://www.instagram.com/babytracker_app/", "https://apps.apple.com/app/id6781867516", "https://play.google.com/store/apps/details?id=com.aibabytracking"]}, {"@type": "MobileApplication", "name": "Bebeğim – Baby Tracker", "alternateName": "Bebeğim", "url": "https://ykavras.github.io/baby-tracking/", "description": "Emzirme, uyku ve bez takibi, uyku planı, 12 uyutucu ses, 240'tan fazla besinli ek gıda rehberi, hamilelik takibi ve ay ay bebek gelişimi. iPhone ve Android'de.", "operatingSystem": "iOS, Android", "applicationCategory": "HealthApplication", "inLanguage": ["tr", "en", "de", "az", "ru", "tk", "kk", "ar", "ja"], "image": "https://ykavras.github.io/baby-tracking/assets/icon.png", "screenshot": ["https://ykavras.github.io/baby-tracking/assets/shots/tr-hub.webp", "https://ykavras.github.io/baby-tracking/assets/shots/tr-sleep-plan.webp", "https://ykavras.github.io/baby-tracking/assets/shots/tr-solids.webp", "https://ykavras.github.io/baby-tracking/assets/shots/tr-book.webp"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "downloadUrl": ["https://apps.apple.com/app/id6781867516", "https://play.google.com/store/apps/details?id=com.aibabytracking"], "publisher": {"@id": "https://ykavras.github.io/baby-tracking/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Bebeğim ücretsiz mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Bebeğim'i App Store ve Google Play'den ücretsiz indirebilirsiniz. Kayıtlar, hatırlatıcılar, 15 rapor, PDF, aile paylaşımı ve ek gıda rehberi ücretsizdir. Uyku planı, ek gıda planı ve Gelişim Kitabı'nın ikinci aydan sonrası Premium ile açılır."}}, {"@type": "Question", "name": "Eşim ve bakıcıyla aynı bebeği takip edebilir miyiz?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Uygulamada bir davet kodu oluşturup 5 kişiye kadar davet edebilirsiniz. Herkes kendi hesabıyla girer ve aynı bebeğin gününü görür; bunun için Premium gerekmez."}}, {"@type": "Question", "name": "Uyutucu sesler internetsiz çalışır mı?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Pış pış, anne karnı, beyaz gürültü dahil 12 sesin tamamı internet olmadan çalışır. Sesler uygulama açıkken çalar ve bu sırada ekran kapanmaz."}}, {"@type": "Question", "name": "Hamilelikte kullanabilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Doğum öncesi modülü 40. haftaya kadar hafta hafta takip, kontrol takvimi, tekme ve kasılma sayacı sunar. Bebeğiniz doğunca takibiniz bebek profiline dönüşür."}}, {"@type": "Question", "name": "Ek gıdaya ne zaman ve nasıl başlayacağımı gösteriyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. 240'tan fazla besin için kaçıncı aydan verilebileceği, yaşa göre nasıl hazırlanacağı, boğulma riski ve alerjen bilgisi yer alır. Denediklerinizi ve tepkileri kaydedebilirsiniz."}}, {"@type": "Question", "name": "Hangi dilleri destekliyor?", "acceptedAnswer": {"@type": "Answer", "text": "Türkçe, İngilizce, Almanca, Azerbaycan Türkçesi, Rusça, Türkmence, Kazakça, Arapça ve Japonca."}}, {"@type": "Question", "name": "Verilerim güvende mi?", "acceptedAnswer": {"@type": "Answer", "text": "Kayıtlarınız hesabınızda saklanır ve cihazlarınız arasında eşitlenir. Uygulamada reklam gösterilmez, verileriniz satılmaz. Ayrıntılar Gizlilik Politikası'ndadır."}}, {"@type": "Question", "name": "Bebeğim tıbbi tavsiye verir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Bebeğim bir takip ve bilgi uygulamasıdır, tıbbi cihaz değildir. Sağlıkla ilgili konularda doktorunuza danışın."}}]}]}</script>
 </head>
 <body>
   <header class="top">
     <div class="wrap">
       <a class="brand" href="#top" aria-label="Bebeğim"><img src="assets/icon.png" alt="" width="38" height="38" /><span>Bebeğim</span></a>
       <nav class="nav" aria-label="Menu">
-        <a href="#features" data-i18n="nav.features">Özellikler</a>
-        <a href="#premium" data-i18n="nav.premium">Premium</a>
-        <a href="#download" data-i18n="nav.download">İndir</a>
+        <a href="ek-gida/">Ek gıda rehberi</a>
+        <a href="#features">Özellikler</a>
+        <a href="#premium">Premium</a>
+        <a href="#faq">SSS</a>
+        <a href="#download">İndir</a>
       </nav>
       <div class="controls">
         <div class="seg" role="group" aria-label="Language / Dil">
-          <button type="button" data-lang="tr">TR</button>
-          <button type="button" data-lang="en">EN</button>
+          <a href="./" hreflang="tr" lang="tr" aria-current="page">TR</a>
+          <a href="en/" hreflang="en" lang="en" >EN</a>
         </div>
-        <div class="seg" role="group" data-i18n-label="theme.label" aria-label="Tema">
-          <button type="button" data-theme-set="system" data-i18n-label="theme.system" aria-label="Sistem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></button>
-          <button type="button" data-theme-set="light" data-i18n-label="theme.light" aria-label="Açık"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
-          <button type="button" data-theme-set="dark" data-i18n-label="theme.dark" aria-label="Koyu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+        <div class="seg" role="group" aria-label="Tema">
+          <button type="button" data-theme-set="system" aria-label="Sistem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></button>
+          <button type="button" data-theme-set="light" aria-label="Açık"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+          <button type="button" data-theme-set="dark" aria-label="Koyu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
         </div>
       </div>
     </div>
@@ -53,72 +68,93 @@
     <section class="hero">
       <div class="wrap">
         <div class="copy">
-          <span class="eyebrow" data-i18n="hero.eyebrow">Yeni ebeveynler için bebek takip uygulaması</span>
-          <h1 data-i18n-html="hero.title">Bebeğin için her şey, <mark>tek uygulamada.</mark></h1>
-          <p class="lead" data-i18n="hero.lead">Emzirmeyi, uykuyu, bezi ve büyümeyi tek dokunuşla kaydedin. Sıradaki uykuyu önceden görün, ek gıdaya güvenle başlayın, bebeğinizin gelişimini ay ay izleyin.</p>
+          <span class="eyebrow">Bebek takip uygulaması · iPhone ve Android</span>
+          <h1>Bebeğinin bir sonraki ihtiyacını <mark>önceden bil.</mark></h1>
+          <p class="lead">Emzirmeyi, uykuyu ve bezi saniyeler içinde kaydedin; sıradaki beslenmeyi ve uykuyu önceden görün. Hamilelikten ek gıdaya, uyutucu seslerden ay ay gelişime kadar her şey tek uygulamada.</p>
           <div class="stores">
             <a class="store ios" href="https://apps.apple.com/app/id6781867516">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.1 1.72-3.11 1.8-3.16-.98-1.43-2.5-1.63-3.04-1.65-1.29-.13-2.52.76-3.18.76-.66 0-1.67-.74-2.75-.72-1.41.02-2.72.82-3.45 2.09-1.47 2.55-.38 6.33 1.06 8.4.7 1.01 1.53 2.15 2.62 2.11 1.05-.04 1.45-.68 2.72-.68 1.27 0 1.63.68 2.74.66 1.13-.02 1.85-1.03 2.54-2.05.8-1.17 1.13-2.3 1.15-2.36-.03-.01-2.2-.85-2.21-3.37zM14.3 6.43c.58-.7.97-1.68.86-2.65-.83.03-1.84.55-2.44 1.25-.53.62-1 1.62-.88 2.57.93.07 1.88-.47 2.46-1.17z"/></svg>
-              <span class="t"><small data-i18n="store.ios">App Store'dan</small><b>App Store</b></span>
+              <span class="t"><small>App Store'dan</small><b>App Store</b></span>
             </a>
             <a class="store play" href="https://play.google.com/store/apps/details?id=com.aibabytracking&amp;referrer=utm_source%3Dwebsite">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2.8c-.3.2-.5.6-.5 1.1v16.2c0 .5.2.9.5 1.1L14 12 5 2.8zm10.1 10.3 2.3 2.3-10.6 6 8.3-8.3zm0-2.2L6.8 2.6l10.6 6-2.3 2.3zm3.6-1.1 2.6 1.5c.7.4.7 1.1 0 1.5l-2.6 1.5-2.5-2.5 2.5-2z"/></svg>
-              <span class="t"><small data-i18n="store.play">Google Play'den</small><b>Google Play</b></span>
+              <span class="t"><small>Google Play'den</small><b>Google Play</b></span>
             </a>
           </div>
           <ul class="facts">
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="facts.free">Ücretsiz indirin</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="facts.langs">9 dilde</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="facts.sync">Tüm cihazlarda eşitlenir</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ücretsiz indirin</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>9 dilde</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Aileyle ücretsiz paylaşım</span></li>
           </ul>
         </div>
         <div class="phones">
-          <div class="phone p2"><img data-shot="solids" src="assets/tr-solids.jpg" alt="Ek Gıda" width="600" height="1304" /></div>
-          <div class="phone p3"><img data-shot="sleep-plan" src="assets/tr-sleep-plan.jpg" alt="Uyku planı" width="600" height="1304" /></div>
-          <div class="phone p1"><img data-shot="home" src="assets/tr-home.jpg" alt="Ana sayfa" width="600" height="1304" /></div>
+          <div class="phone p2"><img src="assets/shots/tr-solids.webp" alt="Ek gıda takibi ekranı" width="600" height="1304" /></div>
+          <div class="phone p3"><img src="assets/shots/tr-sleep-plan.webp" alt="Bebek uyku planı ekranı: sıradaki uyku saati" width="600" height="1304" /></div>
+          <div class="phone p1"><img src="assets/shots/tr-hub.webp" alt="Bebeğim uygulamasının Modüller ekranı" width="600" height="1304" fetchpriority="high" /></div>
         </div>
+      </div>
+    </section>
+
+    <section class="mods" aria-labelledby="mods-t">
+      <div class="wrap">
+        <p class="kicker">Modüller</p>
+        <h2 id="mods-t">Tek ekrandan beş modül.</h2>
+        <ul>
+          <li><b>Bebeğim</b><span>Emzirme, uyku, bez, büyüme ve sağlık kayıtları</span></li>
+          <li><b>Ek Gıda</b><span>240'tan fazla besin, alerjenler ve tarifler</span></li>
+          <li><b>Uyku</b><span>Uyku planı ve 12 uyutucu ses</span></li>
+          <li><b>Doğum öncesi</b><span>Hafta hafta hamilelik takibi</span></li>
+          <li><b>Gelişim Kitabı</b><span>24 ay boyunca ay ay gelişim</span></li>
+        </ul>
       </div>
     </section>
 
     <section id="features">
       <div class="wrap">
         <div class="head">
-          <p class="kicker" data-i18n="feat.kicker">Özellikler</p>
-          <h2 data-i18n="feat.title">Yorgun bir gecede bile tek elle.</h2>
-          <p class="sub" data-i18n="feat.sub">İlk günden ilk yaş gününe kadar ihtiyacınız olan her şey; sade, hızlı ve gece de rahat okunur.</p>
+          <p class="kicker">Özellikler</p>
+          <h2>Yorgun bir gecede bile tek elle.</h2>
+          <p class="sub">Doğumdan önce başlar, ilk iki yıl boyunca yanınızdadır. Sade, hızlı ve gece de rahat okunur.</p>
         </div>
         <div class="grid">
           <article class="card">
-            <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 7c0-2 2-2 2-4M13 7c0-2 2-2 2-4"/></svg></span>
-            <h3 data-i18n="f1.t">Ek Gıda rehberi</h3>
-            <p data-i18n="f1.d">240'tan fazla besin, 9 alerjen takibi ve yaşına uygun tarifler. Denediklerini ve tepkileri tek yerde görün.</p>
+            <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg></span>
+            <h3>Emzirme ve beslenme takibi</h3><p>Sol, sağ ya da iki taraf için emzirme sayacı; biberon, süt sağma ve ek gıda kayıtları. Sıradaki beslenmeyi tahmin eden hatırlatıcı.</p>
           </article>
           <article class="card">
-            <span class="tag">Premium</span>
             <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span>
-            <h3 data-i18n="f2.t">Uyku planı</h3>
-            <p data-i18n="f2.d">Bebeğinizin kendi kayıtlarından her gün yeniden hesaplanan şekerleme ve gece yatış saatleri.</p>
+            <h3>Uyku takibi</h3><p>Şekerleme ve gece uykusunu kronometreyle kaydedin. Durdurmayı unutursanız bitiş saatini sonradan düzeltin.</p>
           </article>
           <article class="card">
             <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
-            <h3 data-i18n="f3.t">Uyutucu sesler</h3>
-            <p data-i18n="f3.d">Pış pış, anne karnı, beyaz ve kahverengi gürültü, yağmur, deniz: internetsiz çalışan 8 rahatlatıcı ses.</p>
-          </article>
-          <article class="card">
-            <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg></span>
-            <h3 data-i18n="f4.t">Tek dokunuşla takip</h3>
-            <p data-i18n="f4.d">Sol ve sağ emzirme sayacı, biberon, bez, uyku, kilo ve boy. Sıradaki beslenmeyi tahmin eden hatırlatıcı.</p>
-          </article>
-          <article class="card">
-            <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2zM22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg></span>
-            <h3 data-i18n="f5.t">Gelişim Kitabı</h3>
-            <p data-i18n="f5.d">İlk yılın her ayı için 4 bölüm ve kısa bir video. İlk ayın metinleri ücretsiz.</p>
+            <h3>Uyutucu sesler</h3><p>Pış pış, anne karnı, beyaz, pembe ve kahverengi gürültü, saç kurutma makinesi, süpürge, yağmur, deniz ve daha fazlası: internetsiz çalışan 12 ses.</p>
           </article>
           <article class="card">
             <span class="tag">Premium</span>
+            <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h3"/></svg></span>
+            <h3>Uyku planı</h3><p>Bebeğinizin kendi kayıtlarından her gün yeniden hesaplanan şekerleme ve gece yatış saatleri. Uyku vakti gelince bildirim.</p>
+          </article>
+          <article class="card">
+            <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 7c0-2 2-2 2-4M13 7c0-2 2-2 2-4"/></svg></span>
+            <h3>Ek gıda rehberi</h3><p>240'tan fazla besin: kaçıncı aydan verilir, nasıl hazırlanır, boğulma riski ve alerjen bilgisi. 9 alerjenin takibi ve tepki kaydı.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Yeni</span>
+            <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></span>
+            <h3>Hamilelik takibi</h3><p>40. haftaya kadar hafta hafta bebeğin boyu ve kilosu, kontrol takvimi, tekme ve kasılma sayacı, hastane çantası listesi.</p>
+          </article>
+          <article class="card">
+            <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2zM22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg></span>
+            <h3>Gelişim Kitabı</h3><p>24 ay, her ay 4 bölüm: hareket, dil, beslenme ve uyku, sağlık ve güvenlik. İlk ay videosuyla birlikte herkese açık.</p>
+          </article>
+          <article class="card">
+            <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+            <h3>Raporlar ve PDF</h3><p>Günlük ritim, uyku düzeni, beslenme ve büyüme dahil 15 rapor. PDF olarak indirip doktorunuzla paylaşın.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Ücretsiz</span>
             <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2a5 5 0 0 1 5.5 4.8"/></svg></span>
-            <h3 data-i18n="f6.t">Aile paylaşımı</h3>
-            <p data-i18n="f6.d">Eşinizi ve bakıcıları kodla davet edin. Herkes aynı bebeğin gününü anında görür; katılanlar ücretsiz.</p>
+            <h3>Aile paylaşımı</h3><p>Eşinizi ve bakıcıları kodla davet edin, 5 kişiye kadar. Herkes aynı bebeğin gününü kendi hesabından görür.</p>
           </article>
         </div>
       </div>
@@ -128,39 +164,59 @@
       <div class="wrap">
         <div class="row">
           <div class="txt">
-            <p class="kicker" data-i18n="s1.k">Ek Gıda</p>
-            <h2 data-i18n="s1.t">Ek gıdaya güvenle başlayın.</h2>
-            <ul class="ticks">
-              <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="s1.a">Her besin için kaçıncı aydan verileceği, nasıl kesileceği ve alerjen bilgisi</span></li>
-              <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="s1.b">Denedikleri: sevdi mi, tepki oldu mu, kaç besin denendi</span></li>
-              <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="s1.c">Yaşına uygun tarifler ve alışveriş listesi</span></li>
-            </ul>
+            <p class="kicker">Emzirme</p>
+            <h2>Gece emzirmesi tek dokunuşla.</h2>
+            <ul class="ticks"><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sol ve sağ taraf için ayrı sayaç</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sayacı kullanmadıysanız başlangıç ve bitişi elle girin</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sıradaki beslenmeyi tahmin eden hatırlatıcı</span></li></ul>
           </div>
-          <div class="shot"><div class="phone"><img data-shot="solids" src="assets/tr-solids.jpg" alt="Ek Gıda ekranı" width="600" height="1304" loading="lazy" /></div></div>
+          <div class="shot"><div class="phone"><img src="assets/shots/tr-timer.webp" alt="Emzirme sayacı ekranı: sol ve sağ taraf" width="600" height="1304" loading="lazy" /></div></div>
         </div>
         <div class="row rev">
           <div class="txt">
-            <p class="kicker" data-i18n="s2.k">Uyku</p>
-            <h2 data-i18n="s2.t">Sıradaki uykuyu önceden bilin.</h2>
-            <ul class="ticks">
-              <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="s2.a">Yaşına göre şekerleme sayısı ve uyanık kalma süresi</span></li>
-              <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="s2.b">Uyku vakti gelince bildirim</span></li>
-              <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="s2.c">Gece de göz yormayan koyu tema</span></li>
-            </ul>
+            <p class="kicker">Uyku planı</p>
+            <h2>Sıradaki uykuyu önceden bilin.</h2>
+            <ul class="ticks"><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Yaşına göre şekerleme sayısı, uyanık kalma süresi ve günlük uyku aralığı</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Plan, bebeğinizin kayıtlarıyla her gün yeniden hesaplanır</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Uyku vakti gelince bildirim</span></li></ul>
           </div>
-          <div class="shot"><div class="phone"><img data-shot="sleep-plan" src="assets/tr-sleep-plan.jpg" alt="Uyku planı ekranı" width="600" height="1304" loading="lazy" /></div></div>
+          <div class="shot"><div class="phone"><img src="assets/shots/tr-sleep-plan.webp" alt="Bugünkü uyku planı ve sıradaki uyku saati" width="600" height="1304" loading="lazy" /></div></div>
         </div>
         <div class="row">
           <div class="txt">
-            <p class="kicker" data-i18n="s3.k">Gelişim Kitabı</p>
-            <h2 data-i18n="s3.t">Bu ay neler değişiyor?</h2>
-            <ul class="ticks">
-              <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="s3.a">Hareket, dil, beslenme ve uyku, sağlık ve güvenlik</span></li>
-              <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="s3.b">Her ayın kısa videosu</span></li>
-              <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="s3.c">15 rapor ve doktor kontrolü için PDF</span></li>
-            </ul>
+            <p class="kicker">Uyutucu sesler</p>
+            <h2>Pış pış, anne karnı, beyaz gürültü.</h2>
+            <ul class="ticks"><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>12 rahatlatıcı ses, internet olmadan</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Zamanlayıcı bitince ses yavaşça kısılır</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ses çalarken ekran kapanmaz</span></li></ul>
           </div>
-          <div class="shot"><div class="phone"><img data-shot="book" src="assets/tr-book.jpg" alt="Gelişim Kitabı ekranı" width="600" height="1304" loading="lazy" /></div></div>
+          <div class="shot"><div class="phone"><img src="assets/shots/tr-sounds.webp" alt="Uyutucu sesler ekranı: beyaz gürültü" width="600" height="1304" loading="lazy" /></div></div>
+        </div>
+        <div class="row rev">
+          <div class="txt">
+            <p class="kicker">Ek Gıda</p>
+            <h2>Ek gıdaya güvenle başlayın.</h2>
+            <ul class="ticks"><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Her besin için kaçıncı aydan verileceği ve yaşa göre nasıl hazırlanacağı</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Denedikleri: sevdi mi, tepki oldu mu, kaç besin denendi</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Türk mutfağından ek gıda tarifleri ve alışveriş listesi</span></li></ul><p class="more"><a href="ek-gida/">240'tan fazla besinin rehberini inceleyin →</a></p>
+          </div>
+          <div class="shot"><div class="phone"><img src="assets/shots/tr-solids.webp" alt="Ek gıda ana ekranı: bugünün besin önerisi" width="600" height="1304" loading="lazy" /></div></div>
+        </div>
+        <div class="row">
+          <div class="txt">
+            <p class="kicker">Alerjenler</p>
+            <h2>Alerjenleri tek tek tanıtın.</h2>
+            <ul class="ticks"><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Yumurta, süt ürünü, buğday ve yer fıstığı dahil 9 alerjenin takibi</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tepki kaydı ve doktor için PDF</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Premium ile alerjen programı: sıradaki alerjen ve tekrar hatırlatmaları</span></li></ul>
+          </div>
+          <div class="shot"><div class="phone"><img src="assets/shots/tr-allergens.webp" alt="Alerjen takibi ekranı: yumurta, süt, buğday ve yer fıstığı tanıtıldı" width="600" height="1304" loading="lazy" /></div></div>
+        </div>
+        <div class="row rev">
+          <div class="txt">
+            <p class="kicker">Gelişim Kitabı</p>
+            <h2>Bebeğiniz bu ay neler öğreniyor?</h2>
+            <ul class="ticks"><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>24 ay, 96 bölüm: hareket, dil, beslenme ve uyku, sağlık ve güvenlik</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>İlk yılın her ayı için kısa bir video</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>İlk ay herkese ücretsiz</span></li></ul>
+          </div>
+          <div class="shot duo"><div class="phone back"><img src="assets/shots/tr-book-section.webp" alt="Gelişim Kitabı bölümü: hareket ve duyular" width="600" height="1304" loading="lazy" /></div><div class="phone"><img src="assets/shots/tr-book.webp" alt="Gelişim Kitabı 8. ay sayfası: emekleme ve keşif" width="600" height="1304" loading="lazy" /></div></div>
+        </div>
+        <div class="row">
+          <div class="txt">
+            <p class="kicker">Doğum öncesi</p>
+            <h2>Hamilelik hafta hafta.</h2>
+            <ul class="ticks"><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Bebeğiniz hangi meyve boyunda, kaç santim, kaç gram</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Kontrol ve tahlil takvimi, tekme ve kasılma sayacı</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Bebeğiniz doğunca takibiniz bebek profiline dönüşür</span></li></ul>
+          </div>
+          <div class="shot"><div class="phone"><img src="assets/shots/tr-pregnancy.webp" alt="Hamilelik takibi ekranı: 21. hafta, bebek havuç boyunda" width="600" height="1304" loading="lazy" /></div></div>
         </div>
       </div>
     </section>
@@ -170,18 +226,30 @@
         <div class="box">
           <div class="l">
             <p class="kicker">Premium</p>
-            <h2 data-i18n="p.t">Daha fazlasını isteyenlere.</h2>
-            <p data-i18n="p.d">Kayıtlar, hatırlatıcılar, raporlar, PDF, besin sayfaları, alerjen takibi ve kitabın ilk ayı herkese ücretsiz. Premium aşağıdakileri açar.</p>
+            <h2>Daha fazlasını isteyenlere.</h2>
+            <p>Kayıtlar, hatırlatıcılar, 15 rapor ve PDF, aile paylaşımı, besin sayfaları, alerjen takibi ve Gelişim Kitabı'nın ilk ayı herkese ücretsiz. Premium şunları açar:</p>
           </div>
           <div class="r">
-            <span data-i18n="p.1">Uyku planı</span>
-            <span data-i18n="p.2">Ek gıda planı</span>
-            <span data-i18n="p.3">Tüm tarifler</span>
-            <span data-i18n="p.4">Alışveriş listesi</span>
-            <span data-i18n="p.5">Aile paylaşımı</span>
-            <span data-i18n="p.6">Gelişim Kitabı, 12 ay</span>
+            <span>Uyku planı</span><span>Ek gıdaya geçiş planı</span><span>Alerjen programı</span><span>Tüm tarifler ve alışveriş listesi</span><span>Gelişim Kitabı, 24 ay</span><span>Büyüme posteri</span>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq">
+      <div class="wrap">
+        <div class="head">
+          <p class="kicker">Sıkça sorulan sorular</p>
+          <h2>Merak edilenler.</h2>
+        </div>
+        <details><summary>Bebeğim ücretsiz mi?</summary><p>Evet. Bebeğim'i App Store ve Google Play'den ücretsiz indirebilirsiniz. Kayıtlar, hatırlatıcılar, 15 rapor, PDF, aile paylaşımı ve ek gıda rehberi ücretsizdir. Uyku planı, ek gıda planı ve Gelişim Kitabı'nın ikinci aydan sonrası Premium ile açılır.</p></details>
+        <details><summary>Eşim ve bakıcıyla aynı bebeği takip edebilir miyiz?</summary><p>Evet. Uygulamada bir davet kodu oluşturup 5 kişiye kadar davet edebilirsiniz. Herkes kendi hesabıyla girer ve aynı bebeğin gününü görür; bunun için Premium gerekmez.</p></details>
+        <details><summary>Uyutucu sesler internetsiz çalışır mı?</summary><p>Evet. Pış pış, anne karnı, beyaz gürültü dahil 12 sesin tamamı internet olmadan çalışır. Sesler uygulama açıkken çalar ve bu sırada ekran kapanmaz.</p></details>
+        <details><summary>Hamilelikte kullanabilir miyim?</summary><p>Evet. Doğum öncesi modülü 40. haftaya kadar hafta hafta takip, kontrol takvimi, tekme ve kasılma sayacı sunar. Bebeğiniz doğunca takibiniz bebek profiline dönüşür.</p></details>
+        <details><summary>Ek gıdaya ne zaman ve nasıl başlayacağımı gösteriyor mu?</summary><p>Evet. 240'tan fazla besin için kaçıncı aydan verilebileceği, yaşa göre nasıl hazırlanacağı, boğulma riski ve alerjen bilgisi yer alır. Denediklerinizi ve tepkileri kaydedebilirsiniz.</p></details>
+        <details><summary>Hangi dilleri destekliyor?</summary><p>Türkçe, İngilizce, Almanca, Azerbaycan Türkçesi, Rusça, Türkmence, Kazakça, Arapça ve Japonca.</p></details>
+        <details><summary>Verilerim güvende mi?</summary><p>Kayıtlarınız hesabınızda saklanır ve cihazlarınız arasında eşitlenir. Uygulamada reklam gösterilmez, verileriniz satılmaz. Ayrıntılar Gizlilik Politikası'ndadır.</p></details>
+        <details><summary>Bebeğim tıbbi tavsiye verir mi?</summary><p>Hayır. Bebeğim bir takip ve bilgi uygulamasıdır, tıbbi cihaz değildir. Sağlıkla ilgili konularda doktorunuza danışın.</p></details>
       </div>
     </section>
 
@@ -189,22 +257,22 @@
       <div class="wrap">
         <div class="box">
           <div>
-            <h2 data-i18n="g.t">Bugün başlayın.</h2>
-            <p data-i18n="g.d">Bebeğim'i ücretsiz indirin, ilk kaydı birkaç saniyede yapın.</p>
+            <h2>Bugün başlayın.</h2>
+            <p>Bebeğim'i ücretsiz indirin, ilk kaydı birkaç saniyede yapın.</p>
           </div>
           <div class="stores">
             <a class="store ios" href="https://apps.apple.com/app/id6781867516">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.1 1.72-3.11 1.8-3.16-.98-1.43-2.5-1.63-3.04-1.65-1.29-.13-2.52.76-3.18.76-.66 0-1.67-.74-2.75-.72-1.41.02-2.72.82-3.45 2.09-1.47 2.55-.38 6.33 1.06 8.4.7 1.01 1.53 2.15 2.62 2.11 1.05-.04 1.45-.68 2.72-.68 1.27 0 1.63.68 2.74.66 1.13-.02 1.85-1.03 2.54-2.05.8-1.17 1.13-2.3 1.15-2.36-.03-.01-2.2-.85-2.21-3.37zM14.3 6.43c.58-.7.97-1.68.86-2.65-.83.03-1.84.55-2.44 1.25-.53.62-1 1.62-.88 2.57.93.07 1.88-.47 2.46-1.17z"/></svg>
-              <span class="t"><small data-i18n="store.ios">App Store'dan</small><b>App Store</b></span>
+              <span class="t"><small>App Store'dan</small><b>App Store</b></span>
             </a>
             <a class="store play" href="https://play.google.com/store/apps/details?id=com.aibabytracking&amp;referrer=utm_source%3Dwebsite">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2.8c-.3.2-.5.6-.5 1.1v16.2c0 .5.2.9.5 1.1L14 12 5 2.8zm10.1 10.3 2.3 2.3-10.6 6 8.3-8.3zm0-2.2L6.8 2.6l10.6 6-2.3 2.3zm3.6-1.1 2.6 1.5c.7.4.7 1.1 0 1.5l-2.6 1.5-2.5-2.5 2.5-2z"/></svg>
-              <span class="t"><small data-i18n="store.play">Google Play'den</small><b>Google Play</b></span>
+              <span class="t"><small>Google Play'den</small><b>Google Play</b></span>
             </a>
           </div>
           <div class="qr">
-            <img id="qr" src="assets/qr-indir.png" alt="QR" width="112" height="112" />
-            <span data-i18n="g.qr">Telefonunuzun kamerasıyla okutun</span>
+            <img src="assets/qr-indir.png" alt="QR" width="112" height="112" loading="lazy" />
+            <span>Telefonunuzun kamerasıyla okutun</span>
           </div>
         </div>
       </div>
@@ -216,14 +284,16 @@
       <div>
         <p><b>Bebeğim – Baby Tracker</b></p>
         <p>Albert Medya Yazılım ve Dijital Yayıncılık Hizmetleri A.Ş.</p>
-        <p><span data-i18n="ft.contact">İletişim</span>: <a href="mailto:support@albertsoftware.com">support@albertsoftware.com</a></p>
+        <p>İletişim: <a href="mailto:support@albertsoftware.com">support@albertsoftware.com</a></p>
+        <p>Instagram: <a href="https://www.instagram.com/babytracker.co/" rel="me">@babytracker.co</a></p>
       </div>
       <nav class="links" aria-label="Legal">
-        <a href="privacy.html" data-i18n="ft.privacy">Gizlilik Politikası</a>
-        <a href="terms.html" data-i18n="ft.terms">Kullanım Koşulları</a>
-        <a href="delete-account.html" data-i18n="ft.delete">Hesap Silme</a>
+        <a href="ek-gida/">Ek gıda rehberi</a>
+        <a href="privacy.html">Gizlilik Politikası</a>
+        <a href="terms.html">Kullanım Koşulları</a>
+        <a href="delete-account.html">Hesap Silme</a>
       </nav>
-      <p data-i18n="ft.medical">Bebeğim tıbbi bir cihaz değildir; sağlıkla ilgili konularda doktorunuza danışın. © 2026</p>
+      <p>Bebeğim tıbbi bir cihaz değildir; sağlıkla ilgili konularda doktorunuza danışın. © 2026</p>
     </div>
   </footer>
 
