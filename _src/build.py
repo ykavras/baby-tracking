@@ -73,16 +73,16 @@ def jsonld(t):
         "operatingSystem": "iOS, Android",
         "applicationCategory": "HealthApplication",
         "inLanguage": ["tr", "en", "de", "az", "ru", "tk", "kk", "ar", "ja"],
-        "image": "https://ykavras.github.io/baby-tracking/assets/icon.png",
-        "screenshot": [f"https://ykavras.github.io/baby-tracking/assets/shots/{t['lang']}-{s}.webp"
+        "image": "https://babytrackerdaily.com/assets/icon.png",
+        "screenshot": [f"https://babytrackerdaily.com/assets/shots/{t['lang']}-{s}.webp"
                        for s in ("hub", "sleep-plan", "solids", "book")],
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
         "downloadUrl": [STORE_IOS, "https://play.google.com/store/apps/details?id=com.aibabytracking"],
-        "publisher": {"@id": "https://ykavras.github.io/baby-tracking/#org"},
+        "publisher": {"@id": "https://babytrackerdaily.com/#org"},
     }
     org = {
         "@type": "Organization",
-        "@id": "https://ykavras.github.io/baby-tracking/#org",
+        "@id": "https://babytrackerdaily.com/#org",
         "name": "Albert Medya Yazılım ve Dijital Yayıncılık Hizmetleri A.Ş.",
         "email": "support@albertsoftware.com",
         "sameAs": ["https://www.instagram.com/babytracker.co/", "https://www.instagram.com/babytracker_app/",

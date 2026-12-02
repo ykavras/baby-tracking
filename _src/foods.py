@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 APP = ROOT.parent / "ai-baby-tracker"
 CONTENT = APP / "lib/solids/content"
-SITE = "https://ykavras.github.io/baby-tracking/"
+SITE = "https://babytrackerdaily.com/"
 STORE_IOS = "https://apps.apple.com/app/id6781867516"
 TODAY = date.today().isoformat()
 BANDS = ["6-8", "9-11", "12+"]
