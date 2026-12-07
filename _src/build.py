@@ -19,7 +19,7 @@ TICK_BIG = TICK.replace('width="18" height="18"', 'width="22" height="22"').repl
 
 # Show rows: (strings prefix, screenshot), alternating sides.
 ROWS = [("s1", "timer"), ("s2", "sleep-plan"), ("s3", "sounds"), ("s4", "solids"),
-        ("s5", "allergens"), ("s6", "book", "book-section"), ("s7", "pregnancy")]
+        ("s5", "allergens"), ("s6", "book", "book-section")]
 
 
 def stores(t):
