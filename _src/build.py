@@ -19,7 +19,7 @@ TICK_BIG = TICK.replace('width="18" height="18"', 'width="22" height="22"').repl
 
 # Show rows: (strings prefix, screenshot), alternating sides.
 ROWS = [("s1", "timer"), ("s2", "sleep-plan"), ("s3", "sounds"), ("s4", "solids"),
-        ("s5", "allergens"), ("s6", "book", "book-section")]
+        ("s5", "allergens"), ("s6", "book", "book-section"), ("s7", "games")]
 
 
 def stores(t):
@@ -75,7 +75,7 @@ def jsonld(t):
         "inLanguage": ["tr", "en", "de", "az", "ru", "tk", "kk", "ar", "ja"],
         "image": "https://babytrackerdaily.com/assets/icon.png",
         "screenshot": [f"https://babytrackerdaily.com/assets/shots/{t['lang']}-{s}.webp"
-                       for s in ("hub", "sleep-plan", "solids", "book")],
+                       for s in ("hub", "sleep-plan", "solids", "book", "games")],
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
         "downloadUrl": [STORE_IOS, "https://play.google.com/store/apps/details?id=com.aibabytracking"],
         "publisher": {"@id": "https://babytrackerdaily.com/#org"},

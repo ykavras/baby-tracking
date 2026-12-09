@@ -6,7 +6,7 @@
     "alt_locale": "en_US",
     "url": "https://babytrackerdaily.com/",
     "title": "Bebeğim: Bebek Takip Uygulaması – Emzirme, Uyku, Ek Gıda",
-    "desc": "Emzirme, uyku ve bez takibi, uyku planı, 12 uyutucu ses, 240'tan fazla besinli ek gıda rehberi ve ay ay bebek gelişimi. iPhone ve Android'de.",
+    "desc": "Emzirme, uyku ve bez takibi, uyku planı, 12 uyutucu ses, 240'tan fazla besinli ek gıda rehberi, 94 ekransız oyun ve ay ay bebek gelişimi. iPhone ve Android'de.",
     "og_title": "Bebeğim – Bebek Takip Uygulaması",
     "og_desc": "Bebeğinin bir sonraki ihtiyacını bil: emzirme, uyku, ek gıda ve gelişim tek uygulamada.",
     "theme.label": "Tema",
@@ -19,7 +19,7 @@
     "nav.download": "İndir",
     "hero.eyebrow": "Bebek takip uygulaması · iPhone ve Android",
     "hero.title": "Bebeğinin bir sonraki ihtiyacını <mark>önceden bil.</mark>",
-    "hero.lead": "Emzirmeyi, uykuyu ve bezi saniyeler içinde kaydedin; sıradaki beslenmeyi ve uykuyu önceden görün. Ek gıdadan uyutucu seslere, ay ay gelişime kadar her şey tek uygulamada.",
+    "hero.lead": "Emzirmeyi, uykuyu ve bezi saniyeler içinde kaydedin; sıradaki beslenmeyi ve uykuyu önceden görün. Ek gıdadan uyutucu seslere, bebeğinizle oynayacağınız oyunlardan ay ay gelişime kadar her şey tek uygulamada.",
     "store.ios": "App Store'dan",
     "store.play": "Google Play'den",
     "facts.free": "Ücretsiz indirin",
@@ -59,7 +59,7 @@
     "f8.t": "Raporlar ve PDF",
     "f8.d": "Günlük ritim, uyku düzeni, beslenme ve büyüme dahil 15 rapor. PDF olarak indirip doktorunuzla paylaşın.",
     "f9.t": "Aile paylaşımı",
-    "f9.d": "Eşinizi ve bakıcıları kodla davet edin, 5 kişiye kadar. Herkes aynı bebeğin gününü kendi hesabından görür.",
+    "f9.d": "Eşinizi ve bakıcıları kodla davet edin, 5 kişiye kadar. Herkes kayıt girip düzenleyebilir; biri kaydedince diğerlerine bildirim gider.",
     "s1.k": "Emzirme",
     "s1.t": "Gece emzirmesi tek dokunuşla.",
     "s1.a": "Sol ve sağ taraf için ayrı sayaç",
@@ -97,10 +97,10 @@
     "s6.c": "İlk ay herkese ücretsiz",
     "s6.alt": "Gelişim Kitabı 8. ay sayfası: emekleme ve keşif",
     "p.t": "Daha fazlasını isteyenlere.",
-    "p.d": "Kayıtlar, hatırlatıcılar, 15 rapor ve PDF, aile paylaşımı, besin sayfaları, alerjen takibi ve Gelişim Kitabı'nın ilk ayı herkese ücretsiz. Premium şunları açar:",
+    "p.d": "Kayıtlar, hatırlatıcılar, 15 rapor ve PDF, aile paylaşımı, besin sayfaları, alerjen takibi, Gelişim Kitabı'nın ilk ayı ve üç oyun herkese ücretsiz. Premium şunları açar:",
     "p.1": "Uyku planı",
-    "p.2": "Ek gıdaya geçiş planı",
-    "p.3": "Alerjen programı",
+    "p.2": "Ek gıda planı ve alerjen programı",
+    "p.3": "Oyun Zamanı: 94 oyunun hepsi",
     "p.4": "Tüm tarifler ve alışveriş listesi",
     "p.5": "Gelişim Kitabı, 24 ay",
     "p.6": "Büyüme posteri",
@@ -109,15 +109,19 @@
     "faq": [
       [
         "Bebeğim ücretsiz mi?",
-        "Evet. Bebeğim'i App Store ve Google Play'den ücretsiz indirebilirsiniz. Kayıtlar, hatırlatıcılar, 15 rapor, PDF, aile paylaşımı ve ek gıda rehberi ücretsizdir. Uyku planı, ek gıda planı ve Gelişim Kitabı'nın ikinci aydan sonrası Premium ile açılır."
+        "Evet. Bebeğim'i App Store ve Google Play'den ücretsiz indirebilirsiniz. Kayıtlar, hatırlatıcılar, 15 rapor, PDF, aile paylaşımı ve ek gıda rehberi ücretsizdir. Uyku planı, ek gıda planı, Gelişim Kitabı'nın ikinci aydan sonrası ve Oyun Zamanı'nın tüm oyunları Premium ile açılır."
       ],
       [
         "Eşim ve bakıcıyla aynı bebeği takip edebilir miyiz?",
-        "Evet. Uygulamada bir davet kodu oluşturup 5 kişiye kadar davet edebilirsiniz. Herkes kendi hesabıyla girer ve aynı bebeğin gününü görür; bunun için Premium gerekmez."
+        "Evet. Uygulamada bir davet kodu oluşturup 5 kişiye kadar davet edebilirsiniz. Herkes kendi hesabıyla girer, aynı bebeğin kayıtlarını girip düzenleyebilir; biri kayıt girince diğerlerine bildirim gider. Bunun için Premium gerekmez."
       ],
       [
         "Uyutucu sesler internetsiz çalışır mı?",
         "Evet. Pış pış, anne karnı, beyaz gürültü dahil 12 sesin tamamı internet olmadan çalışır. Sesler uygulama açıkken çalar ve bu sırada ekran kapanmaz."
+      ],
+      [
+        "Oyun Zamanı nedir?",
+        "Bebeğinizin yaşına uygun, ekran gerektirmeyen 94 oyun: 0–24 ay arası, her biri resimli adımlar, sesli rehber, süre, gereken malzeme ve neyi desteklediğiyle. Her gün bir oyun önerilir; oynadıklarınızı ve favorilerinizi kaydedebilirsiniz. Karın üstü zaman, yüz yüze oyun ve ninni herkese ücretsizdir."
       ],
       [
         "Ek gıdaya ne zaman ve nasıl başlayacağımı gösteriyor mu?",
@@ -149,7 +153,17 @@
     "nav.guide": "Ek gıda rehberi",
     "guide_href": "ek-gida/",
     "s4.more": "240'tan fazla besinin rehberini inceleyin →",
-    "s6.alt2": "Gelişim Kitabı bölümü: hareket ve duyular"
+    "s6.alt2": "Gelişim Kitabı bölümü: hareket ve duyular",
+    "m4.t": "Oyun Zamanı",
+    "m4.d": "0–24 ay için 94 ekransız oyun",
+    "f6.t": "Oyun Zamanı",
+    "f6.d": "Bebeğinizin yaşına göre 94 ekransız oyun: resimli adımlar, sesli rehber, süre ve neyi desteklediği. Üç oyun herkese açık.",
+    "s7.k": "Oyun Zamanı",
+    "s7.t": "Bugün bebeğinizle ne oynasanız?",
+    "s7.a": "0–24 ay, yaşına göre 94 ekransız oyun",
+    "s7.b": "Resimli adımlar ve sesli rehber, 9 dilde",
+    "s7.c": "Karın üstü zaman, yüz yüze oyun ve ninni herkese ücretsiz",
+    "s7.alt": "Oyun Zamanı ekranı: bugünün oyunu ve bu haftanın oyunları"
   },
   "en": {
     "lang": "en",
@@ -158,7 +172,7 @@
     "alt_locale": "tr_TR",
     "url": "https://babytrackerdaily.com/en/",
     "title": "Bebeğim Baby Tracker – Breastfeeding, Sleep & Solids App",
-    "desc": "Breastfeeding, sleep and diaper tracker with a daily sleep schedule, 12 white noise sounds, a 240+ food starting solids guide and monthly development. iPhone and Android.",
+    "desc": "Breastfeeding, sleep and diaper tracker with a daily sleep schedule, 12 white noise sounds, a 240+ food starting solids guide, 94 screen-free baby games and monthly development. iPhone and Android.",
     "og_title": "Bebeğim – Baby Tracker",
     "og_desc": "Know what your baby needs next: feeding, sleep, solids and development in one app.",
     "theme.label": "Theme",
@@ -171,7 +185,7 @@
     "nav.download": "Download",
     "hero.eyebrow": "Baby tracker app · iPhone and Android",
     "hero.title": "Know what your baby <mark>needs next.</mark>",
-    "hero.lead": "Log feeds, sleep and diapers in seconds and see the next feed and nap coming. From first foods to white noise and month-by-month development, everything is in one app.",
+    "hero.lead": "Log feeds, sleep and diapers in seconds and see the next feed and nap coming. From first foods and white noise to games you play together and month-by-month development, everything is in one app.",
     "store.ios": "Download on the",
     "store.play": "Get it on",
     "facts.free": "Free to download",
@@ -211,7 +225,7 @@
     "f8.t": "Reports & PDF",
     "f8.d": "15 reports including daily rhythm, sleep patterns, feeding and growth. Export a PDF and share it with your pediatrician.",
     "f9.t": "Family sharing",
-    "f9.d": "Invite your partner and caregivers with a code, up to 5 people. Everyone follows the same baby's day on their own account.",
+    "f9.d": "Invite your partner and caregivers with a code, up to 5 people. Everyone can add and edit logs; when one of you saves, the others get a notification.",
     "s1.k": "Breastfeeding",
     "s1.t": "Night feeds in one tap.",
     "s1.a": "Separate timers for the left and right side",
@@ -249,10 +263,10 @@
     "s6.c": "Month 1 is free for everyone",
     "s6.alt": "Development Book, month 8: crawling and exploring",
     "p.t": "For parents who want more.",
-    "p.d": "Logs, reminders, 15 reports and PDF, family sharing, food pages, allergen tracking and the Development Book's first month are free for everyone. Premium unlocks:",
+    "p.d": "Logs, reminders, 15 reports and PDF, family sharing, food pages, allergen tracking, the Development Book's first month and three games are free for everyone. Premium unlocks:",
     "p.1": "Sleep schedule",
-    "p.2": "Solids plan",
-    "p.3": "Allergen schedule",
+    "p.2": "Solids plan and allergen schedule",
+    "p.3": "Playtime: all 94 games",
     "p.4": "All recipes and shopping list",
     "p.5": "Development Book, 24 months",
     "p.6": "Growth poster",
@@ -261,15 +275,19 @@
     "faq": [
       [
         "Is Bebeğim free?",
-        "Yes. You can download Bebeğim for free on the App Store and Google Play. Logs, reminders, 15 reports, PDF export, family sharing and the solids guide are free. The sleep schedule, the solids plan and the Development Book after month 1 come with Premium."
+        "Yes. You can download Bebeğim for free on the App Store and Google Play. Logs, reminders, 15 reports, PDF export, family sharing and the solids guide are free. The sleep schedule, the solids plan, the Development Book after month 1 and all Playtime games come with Premium."
       ],
       [
         "Can my partner and our caregiver follow the same baby?",
-        "Yes. Create an invite code in the app and invite up to 5 people. Everyone signs in with their own account and follows the same baby's day; no Premium needed."
+        "Yes. Create an invite code in the app and invite up to 5 people. Everyone signs in with their own account and can add and edit the same baby's logs; when one of you saves, the others get a notification. No Premium needed."
       ],
       [
         "Do the white noise sounds work offline?",
         "Yes. All 12 sounds, including shushing, womb sounds and white noise, work without an internet connection. Sounds play while the app is open, and the screen stays on."
+      ],
+      [
+        "What is Playtime?",
+        "94 screen-free games matched to your baby's age, from 0 to 24 months, each with illustrated steps, a voice guide, how long it takes, what you need and what it supports. A game is suggested every day, and you can keep track of what you played and save favorites. Tummy time, a face-to-face game and a lullaby are free for everyone."
       ],
       [
         "Does it show when and how to start solids?",
@@ -301,6 +319,16 @@
     "nav.guide": "Solids guide",
     "guide_href": "solids/",
     "s4.more": "Browse the guide to 240+ foods →",
-    "s6.alt2": "Development Book chapter: movement and senses"
+    "s6.alt2": "Development Book chapter: movement and senses",
+    "m4.t": "Playtime",
+    "m4.d": "94 screen-free games for 0–24 months",
+    "f6.t": "Playtime",
+    "f6.d": "94 screen-free games by your baby's age: illustrated steps, a voice guide, how long and what it supports. Three games are open to everyone.",
+    "s7.k": "Playtime",
+    "s7.t": "What will you play with your baby today?",
+    "s7.a": "94 screen-free games for 0–24 months, by age",
+    "s7.b": "Illustrated steps and a voice guide, in 9 languages",
+    "s7.c": "Tummy time, a face-to-face game and a lullaby are free for everyone",
+    "s7.alt": "Playtime screen: today's game and this week's games"
   }
 }
