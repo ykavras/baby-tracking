@@ -72,7 +72,7 @@ def jsonld(t):
         "description": t["desc"],
         "operatingSystem": "iOS, Android",
         "applicationCategory": "HealthApplication",
-        "inLanguage": ["tr", "en", "de", "az", "ru", "tk", "kk", "ar", "ja"],
+        "inLanguage": ["tr", "en", "de", "az", "ru", "ar"],
         "image": "https://babytrackerdaily.com/assets/icon.png",
         "screenshot": [f"https://babytrackerdaily.com/assets/shots/{t['lang']}-{s}.webp"
                        for s in ("hub", "sleep-plan", "solids", "book", "games")],

@@ -23,7 +23,7 @@
     "store.ios": "App Store'dan",
     "store.play": "Google Play'den",
     "facts.free": "Ücretsiz indirin",
-    "facts.langs": "9 dilde",
+    "facts.langs": "6 dilde",
     "facts.family": "Aileyle ücretsiz paylaşım",
     "alt.hub": "Bebeğim uygulamasının Modüller ekranı",
     "alt.sleep-plan": "Bebek uyku planı ekranı: sıradaki uyku saati",
@@ -129,7 +129,7 @@
       ],
       [
         "Hangi dilleri destekliyor?",
-        "Türkçe, İngilizce, Almanca, Azerbaycan Türkçesi, Rusça, Türkmence, Kazakça, Arapça ve Japonca."
+        "Türkçe, İngilizce, Almanca, Azerbaycan Türkçesi, Rusça ve Arapça."
       ],
       [
         "Verilerim güvende mi?",
@@ -161,7 +161,7 @@
     "s7.k": "Oyun Zamanı",
     "s7.t": "Bugün bebeğinizle ne oynasanız?",
     "s7.a": "0–24 ay, yaşına göre 94 ekransız oyun",
-    "s7.b": "Resimli adımlar ve sesli rehber, 9 dilde",
+    "s7.b": "Resimli adımlar ve sesli rehber, 6 dilde",
     "s7.c": "Karın üstü zaman, yüz yüze oyun ve ninni herkese ücretsiz",
     "s7.alt": "Oyun Zamanı ekranı: bugünün oyunu ve bu haftanın oyunları"
   },
@@ -189,7 +189,7 @@
     "store.ios": "Download on the",
     "store.play": "Get it on",
     "facts.free": "Free to download",
-    "facts.langs": "9 languages",
+    "facts.langs": "6 languages",
     "facts.family": "Free family sharing",
     "alt.hub": "The Modules screen of the Bebeğim baby tracker",
     "alt.sleep-plan": "Baby sleep schedule screen showing the next nap",
@@ -295,7 +295,7 @@
       ],
       [
         "Which languages does it support?",
-        "English, Turkish, German, Azerbaijani, Russian, Turkmen, Kazakh, Arabic and Japanese."
+        "English, Turkish, German, Azerbaijani, Russian and Arabic."
       ],
       [
         "Is my data safe?",
@@ -327,7 +327,7 @@
     "s7.k": "Playtime",
     "s7.t": "What will you play with your baby today?",
     "s7.a": "94 screen-free games for 0–24 months, by age",
-    "s7.b": "Illustrated steps and a voice guide, in 9 languages",
+    "s7.b": "Illustrated steps and a voice guide, in 6 languages",
     "s7.c": "Tummy time, a face-to-face game and a lullaby are free for everyone",
     "s7.alt": "Playtime screen: today's game and this week's games"
   }
