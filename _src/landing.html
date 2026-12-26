@@ -101,6 +101,30 @@
       </div>
     </section>
 
+    <section id="assistant" class="ask" aria-labelledby="ask-t">
+      <div class="wrap">
+        <div class="box">
+          <div class="l">
+            <p class="kicker">{{a.k}}</p>
+            <h2 id="ask-t">{{a.t}}</h2>
+            <p class="sub">{{a.d}}</p>
+            <p class="tap">{{a.tap}}</p>
+            <div class="qs">{{ask_qs}}</div>
+          </div>
+          <div class="r">
+            <div class="who">
+              <img src="{{base}}assets/assistant/eylul.webp" alt="" width="112" height="112" loading="lazy" />
+              <div><h3>Eylül Ada</h3><p>{{a.eg}}</p></div>
+            </div>
+            <div class="chats" aria-live="polite">{{ask_chats}}
+            </div>
+            <p class="quota">{{a.quota}}</p>
+            <p class="note">{{a.note}}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="features">
       <div class="wrap">
         <div class="head">

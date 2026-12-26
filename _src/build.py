@@ -16,6 +16,7 @@ STORE_PLAY = "https://play.google.com/store/apps/details?id=com.aibabytracking&r
 TICK = ('<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" '
         'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>')
 TICK_BIG = TICK.replace('width="18" height="18"', 'width="22" height="22"').replace('stroke-width="2.4"', 'stroke-width="3"')
+CHEVRON = TICK.replace('width="18" height="18"', 'width="20" height="20"').replace("M20 6 9 17l-5-5", "m9 6 6 6-6 6")
 
 # Show rows: (strings prefix, screenshot), alternating sides.
 ROWS = [("s1", "timer"), ("s2", "sleep-plan"), ("s3", "sounds"), ("s4", "solids"),
@@ -59,6 +60,19 @@ def rows(t):
     return "\n        ".join(out)
 
 
+def ask(t):
+    """Assistant section: the sample questions, and one sample chat per question (home.js switches them)."""
+    qs = "".join(f'<button type="button" aria-pressed="{"false" if i else "true"}">{q}{CHEVRON}</button>'
+                 for i, (q, *_) in enumerate(t["ask"]))
+    chats = "".join(f'''
+              <div class="qa"{" hidden" if i else ""}>
+                <p class="q">{q}</p>
+                <div class="a">{"".join(f"<p>{p}</p>" for p in answer)}</div>
+                <span class="go"><img src="{t["base"]}assets/assistant/{module}.webp" alt="" width="36" height="36" loading="lazy" />{opens}</span>
+              </div>''' for i, (q, answer, module, opens) in enumerate(t["ask"]))
+    return {"ask_qs": qs, "ask_chats": chats}
+
+
 def faq_html(t):
     return "\n        ".join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in t["faq"])
 
@@ -100,7 +114,7 @@ def jsonld(t):
 def build(t):
     page = (SRC / "landing.html").read_text()
     extra = {
-        "stores": stores(t), "tick": TICK, "rows": rows(t), "faq_html": faq_html(t), "jsonld": jsonld(t),
+        "stores": stores(t), "tick": TICK, "rows": rows(t), "faq_html": faq_html(t), "jsonld": jsonld(t), **ask(t),
         "cur_tr": 'aria-current="page"' if t["lang"] == "tr" else "",
         "cur_en": 'aria-current="page"' if t["lang"] == "en" else "",
     }

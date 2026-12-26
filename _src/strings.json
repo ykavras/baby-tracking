@@ -38,6 +38,44 @@
     "m3.d": "Uyku planı ve 12 uyutucu ses",
     "m5.t": "Gelişim Kitabı",
     "m5.d": "24 ay boyunca ay ay gelişim",
+    "a.k": "Bebek bakım asistanı",
+    "a.t": "Aklınıza takılanı Eylül Ada’ya sorun.",
+    "a.d": "Uyku, beslenme ve gelişim sorularınızı bebeğinizin yaşına göre yanıtlar. Gece üçte bile.",
+    "a.tap": "Bir soruya dokunun, nasıl yanıtladığını görün:",
+    "a.eg": "Örnek yanıt: 8 aylık bebek",
+    "a.quota": "İlk 3 soru ücretsiz. Premium ile ayda 20 soru.",
+    "a.note": "Yanıtları yapay zekâ hazırlar, tıbbi tavsiye yerine geçmez. Acil durumda 112’yi arayın.",
+    "ask": [
+      [
+        "Gece kaç kez uyanması normal?",
+        [
+          "Bu ay gecede birkaç kez uyanması normal. Ayrılık kaygısı yüzünden sizi arayabilir; bu dönem geçer.",
+          "Işığı loş, sesinizi alçak tutun. Onu sakinleştirin ama oyuna dönüştürmeyin.",
+          "Her akşam aynı sakin rutini uygulayın."
+        ],
+        "sleep",
+        "Uyku Planı’nı açar"
+      ],
+      [
+        "Parmak besinlerine geçebilir miyiz?",
+        [
+          "Oturabiliyor ve elini ağzına götürebiliyorsa hazırdır.",
+          "Diş etiyle ezebileceği kadar yumuşak başlayın: olgun muz, avokado, buharda pişmiş sebze.",
+          "Yemek boyunca yanında kalın."
+        ],
+        "solids",
+        "Ek Gıda’yı açar"
+      ],
+      [
+        "Hâlâ emeklemiyor, normal mi?",
+        [
+          "Evet, normal. Çoğu bebek emeklemeyi 7 ile 10 ay arasında öğrenir, bazıları hiç emeklemez.",
+          "Sevdiği bir oyuncağı biraz uzağa koyun; ona ulaşmak için hareket etsin."
+        ],
+        "book",
+        "Gelişim Kitabı’nı açar"
+      ]
+    ],
     "feat.kicker": "Özellikler",
     "feat.title": "Yorgun bir gecede bile tek elle.",
     "feat.sub": "Doğumdan itibaren ilk iki yıl boyunca yanınızdadır. Sade, hızlı ve gece de rahat okunur.",
@@ -204,6 +242,44 @@
     "m3.d": "Sleep schedule and 12 soothing sounds",
     "m5.t": "Development Book",
     "m5.d": "Month-by-month development for 24 months",
+    "a.k": "Baby care assistant",
+    "a.t": "Got a question? Ask Eylül Ada.",
+    "a.d": "Answers about sleep, feeding and development that fit your baby’s age, day or night.",
+    "a.tap": "Tap a question to see how she answers:",
+    "a.eg": "Example: 8-month-old baby",
+    "a.quota": "Your first 3 questions are free. Premium gives you 20 a month.",
+    "a.note": "Answers are written by AI and are not medical advice. In an emergency, call your local emergency number.",
+    "ask": [
+      [
+        "How many night wakings are normal?",
+        [
+          "Waking a few times a night is normal this month. Separation anxiety can make your baby call for you; this phase passes.",
+          "Keep lights dim and your voice low. Comfort your baby without turning it into playtime.",
+          "Keep the same calm routine every evening."
+        ],
+        "sleep",
+        "Opens your sleep schedule"
+      ],
+      [
+        "Can we start finger foods?",
+        [
+          "If your baby can sit up and bring their hands to their mouth, they are ready.",
+          "Start soft enough to squash with the gums: ripe banana, avocado, steamed vegetables.",
+          "Stay with them for the whole meal."
+        ],
+        "solids",
+        "Opens Solids"
+      ],
+      [
+        "Not crawling yet. Is that normal?",
+        [
+          "Yes, that’s normal. Most babies learn to crawl between 7 and 10 months, and some never crawl.",
+          "Place a favorite toy a little out of reach so your baby moves to get it."
+        ],
+        "book",
+        "Opens the Development Book"
+      ]
+    ],
     "feat.kicker": "Features",
     "feat.title": "One hand, even at 3 a.m.",
     "feat.sub": "It stays with you from birth through the first two years. Simple, fast and easy to read at night.",

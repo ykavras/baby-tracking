@@ -4,7 +4,7 @@ Statik yasal site. GitHub Pages'te yayınlanır; App Store Connect'te
 **Privacy Policy URL** ve **Terms / Age Suitability URL** olarak kullanılır.
 
 ## Dosyalar
-- `index.html` (TR) ve `en/index.html` (EN) — tanıtım sayfası. **Elle düzenlenmez:** `_src/landing.html` (şablon) ve `_src/strings.json` (metinler) değiştirilip `python3 _src/build.py` çalıştırılır. Her dil ayrı adreste (SEO: hreflang, canonical, JSON-LD); görseller `assets/shots/`, paylaşım görselleri `assets/og-*.jpg`.
+- `index.html` (TR) ve `en/index.html` (EN) — tanıtım sayfası. **Elle düzenlenmez:** `_src/landing.html` (şablon) ve `_src/strings.json` (metinler) değiştirilip `python3 _src/build.py` çalıştırılır. Her dil ayrı adreste (SEO: hreflang, canonical, JSON-LD); görseller `assets/shots/` ve `assets/assistant/` (Eylül Ada bölümü), paylaşım görselleri `assets/og-*.jpg`.
 - `ek-gida/` (TR) ve `en/solids/` (EN) — 243 besinin rehber sayfaları + liste sayfası. **Elle düzenlenmez:** uygulamadaki ücretsiz ek gıda içeriğinden (`ai-baby-tracker/lib/solids/content`) `python3 _src/foods.py` üretir; görseller `assets/foods/`. Premium içerik (tarifler, plan, alışveriş listesi) yayınlanmaz.
 - `sitemap.xml` — `_src/foods.py` üretir (tanıtım + rehber, hreflang çiftleriyle). Google Search Console'a gönderilir (proje sitesi olduğu için robots.txt kullanılamaz).
 - `privacy.html` — Gizlilik Politikası (TR + EN)
